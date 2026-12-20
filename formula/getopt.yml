@@ -1,5 +1,5 @@
 summary: A command-line option parsing utility
 webpage: https://frodo.looijaard.name/project/getopt
-version: 1.1.6 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2026.11.24/getopt-1.1.6-netbsd-10.2-amd64.release.tar.xz 
-bin-sha: 7ebd0960f572cd5a7a49051950b05e2cda59d62a6904064e02c202e6451d9d15
+version: 1.1.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2026.12.20/getopt-1.1.6-netbsd-10.2-amd64.release.tar.xz
+bin-sha: be540d76d8a5c4af8ec660d00fe7f19ee26d461808c7fe9aa1a1bdb48e6843c7

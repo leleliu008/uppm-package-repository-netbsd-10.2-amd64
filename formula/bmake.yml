@@ -1,5 +1,5 @@
 summary: Portable version of NetBSD make(1)
 webpage: https://www.crufty.net/help/sjg/bmake.html
-version: 20260824 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2026.11.24/bmake-20260824-netbsd-10.2-amd64.release.tar.xz 
-bin-sha: 941bd4a4a101a7116d4eef886e413c4cf9a882e3f236da6386e57f1fdc30cccb
+version: 20260824
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2026.12.20/bmake-20260824-netbsd-10.2-amd64.release.tar.xz
+bin-sha: acefac4cb603914fbaa67827571bfb7bf6f0f9dc4d71d1e68ac4fe39ed698f6f
