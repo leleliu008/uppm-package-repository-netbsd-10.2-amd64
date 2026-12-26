@@ -1,5 +1,5 @@
 summary: A command-line utility to print your currently running system information
 webpage: https://github.com/leleliu008/sysinfo
-version: 2026.12.19
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2026.12.20/sysinfo-2026.12.19-netbsd-10.2-amd64.release.tar.xz
-bin-sha: 4d28b49d2396aeec39490dc77f429b8bcf1852782e8d04a3f90c9ffa0465da9f
+version: 2026.12.26
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2026.12.26/sysinfo-2026.12.26-netbsd-10.2-amd64.release.tar.xz
+bin-sha: ecd7a23f4acfc9c4ace47c1bf030865d89648a642cbb2c5d9af44cbeb15430b2
