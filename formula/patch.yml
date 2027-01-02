@@ -1,5 +1,5 @@
 summary: Apply a diff file to an original
 webpage: https://www.gnu.org/software/patch
 version: 2.8.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2026.12.26/patch-2.8.1-netbsd-10.2-amd64.release.tar.xz
-bin-sha: 4384df74dedd44e66229489ce5805977e2d2237db8cf723df7d6a502970ee7e9
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2027.01.02/patch-2.8.1-netbsd-10.2-amd64.release.tar.xz
+bin-sha: c3ae6f1e89980f016f09e360ce9d43254a91dbaab5d3229a7ee53d61a81fefde

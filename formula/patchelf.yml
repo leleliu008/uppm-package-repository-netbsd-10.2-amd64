@@ -1,5 +1,5 @@
 summary: A small utility to modify ELF files
 webpage: https://github.com/NixOS/patchelf
-version: 0.17.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2026.12.26/patchelf-0.17.2-netbsd-10.2-amd64.release.tar.xz
-bin-sha: 411ec555693718c5ffc6ffd916eef11dca0d5fe02fa3eb42b10228cc772a8416
+version: 0.19.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.2-amd64/releases/download/2027.01.02/patchelf-0.19.3-netbsd-10.2-amd64.release.tar.xz
+bin-sha: fb48a9063eb5d251eb79f66aef8f76442f560349bd8f2fd277f0349c3db4aefe
